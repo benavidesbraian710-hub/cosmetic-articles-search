@@ -1,60 +1,60 @@
 {
   "stats": {
-    "total_articles": 3482,
+    "total_articles": 3533,
     "source_count": 18,
     "date_range": {
       "start": "2026-06-15",
-      "end": "2026-11-27"
+      "end": "2026-11-30"
     },
-    "last_update": "2026-11-27T09:36:30.100370"
+    "last_update": "2026-11-30T09:48:01.038851"
   },
   "latest": [
     {
-      "id": 4095,
-      "title": "【财经早餐】2026.11.27星期五",
+      "id": 4144,
+      "title": "A股反弹，资本市场补短板，投资者机会在哪？",
       "source": "财经早餐",
-      "publish_date": "2026-11-27",
-      "url": "https://mp.weixin.qq.com/s/ZgSsc983vtc9GbM6SOh8uA",
+      "publish_date": "2026-11-30",
+      "url": "https://mp.weixin.qq.com/s/eVhBjvIUdqXrZdDdaayfBQ",
       "summary": "",
       "keywords": [],
       "cover": ""
     },
     {
-      "id": 4096,
-      "title": "圣元环保第二增长曲线走到投产前",
+      "id": 4145,
+      "title": "【财经早餐】2026.11.30星期一",
       "source": "财经早餐",
-      "publish_date": "2026-11-27",
-      "url": "https://mp.weixin.qq.com/s/fsRPiFnmXkrMsRJQexCSaw",
+      "publish_date": "2026-11-30",
+      "url": "https://mp.weixin.qq.com/s/skLWsmIHe0jEi3i10zKqNw",
       "summary": "",
       "keywords": [],
       "cover": ""
     },
     {
-      "id": 4094,
-      "title": "皮肤暗沉发黄，可能和“糖化”有关？",
+      "id": 4146,
+      "title": "金价大跌后，为什么有人“越跌越买”？",
+      "source": "财经早餐",
+      "publish_date": "2026-11-30",
+      "url": "https://mp.weixin.qq.com/s/DK-zX_TPwNifnls7tvrpYg",
+      "summary": "",
+      "keywords": [],
+      "cover": ""
+    },
+    {
+      "id": 4143,
+      "title": "微针导入：氨甲环酸和维C，谁淡斑更强？",
       "source": "肤见未来实验室",
-      "publish_date": "2026-11-27",
-      "url": "https://mp.weixin.qq.com/s/4DgbLhMIVHobd1LS3GeTqQ",
+      "publish_date": "2026-11-30",
+      "url": "https://mp.weixin.qq.com/s/kRN2cmKSALueP-jmobfgIQ",
       "summary": "",
       "keywords": [],
       "cover": ""
     },
     {
-      "id": 4080,
-      "title": "双双跻身天猫户外前十，Salomon和Helly Hansen做对了什么？",
+      "id": 4133,
+      "title": "广东拟试点跨境电商税收新模式；SHEIN三季度净利增长26.8%；沃尔玛接入Muse｜跨境电商周报",
       "source": "亿邦动力",
-      "publish_date": "2026-11-26",
-      "url": "https://mp.weixin.qq.com/s/jv5IYiKTV30qn1SmwkS2Og",
-      "summary": "",
-      "keywords": [],
-      "cover": ""
-    },
-    {
-      "id": 4081,
-      "title": "从单站起步到全球布局，跨境卖家的合规门槛正被抹平",
-      "source": "亿邦动力",
-      "publish_date": "2026-11-26",
-      "url": "https://mp.weixin.qq.com/s/Wz3DC31GIftnrZ5Jr_mXOg",
+      "publish_date": "2026-11-29",
+      "url": "https://mp.weixin.qq.com/s/zAyemGwkZlHt3B0bTs3FiA",
       "summary": "",
       "keywords": [],
       "cover": ""
