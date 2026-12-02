@@ -1,60 +1,60 @@
 {
   "stats": {
-    "total_articles": 3533,
+    "total_articles": 3588,
     "source_count": 18,
     "date_range": {
       "start": "2026-06-15",
-      "end": "2026-11-30"
+      "end": "2026-12-01"
     },
-    "last_update": "2026-11-30T09:48:01.038851"
+    "last_update": "2026-12-02T17:38:43.411280"
   },
   "latest": [
     {
-      "id": 4144,
-      "title": "A股反弹，资本市场补短板，投资者机会在哪？",
-      "source": "财经早餐",
-      "publish_date": "2026-11-30",
-      "url": "https://mp.weixin.qq.com/s/eVhBjvIUdqXrZdDdaayfBQ",
-      "summary": "",
-      "keywords": [],
-      "cover": ""
-    },
-    {
-      "id": 4145,
-      "title": "【财经早餐】2026.11.30星期一",
-      "source": "财经早餐",
-      "publish_date": "2026-11-30",
-      "url": "https://mp.weixin.qq.com/s/skLWsmIHe0jEi3i10zKqNw",
-      "summary": "",
-      "keywords": [],
-      "cover": ""
-    },
-    {
-      "id": 4146,
-      "title": "金价大跌后，为什么有人“越跌越买”？",
-      "source": "财经早餐",
-      "publish_date": "2026-11-30",
-      "url": "https://mp.weixin.qq.com/s/DK-zX_TPwNifnls7tvrpYg",
-      "summary": "",
-      "keywords": [],
-      "cover": ""
-    },
-    {
-      "id": 4143,
-      "title": "微针导入：氨甲环酸和维C，谁淡斑更强？",
-      "source": "肤见未来实验室",
-      "publish_date": "2026-11-30",
-      "url": "https://mp.weixin.qq.com/s/kRN2cmKSALueP-jmobfgIQ",
-      "summary": "",
-      "keywords": [],
-      "cover": ""
-    },
-    {
-      "id": 4133,
-      "title": "广东拟试点跨境电商税收新模式；SHEIN三季度净利增长26.8%；沃尔玛接入Muse｜跨境电商周报",
+      "id": 4186,
+      "title": "美团谈本地生活竞争逻辑，同步披露与微信合作进展",
       "source": "亿邦动力",
-      "publish_date": "2026-11-29",
-      "url": "https://mp.weixin.qq.com/s/zAyemGwkZlHt3B0bTs3FiA",
+      "publish_date": "2026-12-01",
+      "url": "https://mp.weixin.qq.com/s/GXVRhsbO3IeiDtdFm-DgPQ",
+      "summary": "",
+      "keywords": [],
+      "cover": ""
+    },
+    {
+      "id": 4187,
+      "title": "TikTok墨西哥试水先买后付，分期支付渐成拉美电商标配",
+      "source": "亿邦动力",
+      "publish_date": "2026-12-01",
+      "url": "https://mp.weixin.qq.com/s/pXYtB-1Cg0vJXqW9e_sb1g",
+      "summary": "",
+      "keywords": [],
+      "cover": ""
+    },
+    {
+      "id": 4188,
+      "title": "AI时代，宁德时代会被平替吗?",
+      "source": "亿邦动力",
+      "publish_date": "2026-12-01",
+      "url": "https://mp.weixin.qq.com/s/JAInaR9e7PRoJ2aG3_dAeg",
+      "summary": "",
+      "keywords": [],
+      "cover": ""
+    },
+    {
+      "id": 4189,
+      "title": "微信小店双12大促来了：好店享全补，直播最高奖200万点成长卡",
+      "source": "亿邦动力",
+      "publish_date": "2026-12-01",
+      "url": "https://mp.weixin.qq.com/s/kcrCymqUrATqjbP4fyK9-g",
+      "summary": "",
+      "keywords": [],
+      "cover": ""
+    },
+    {
+      "id": 4174,
+      "title": "全球动态｜Blumarine 创意总监离任；Puig 收购 Parfums de Marly 和 Initio 母公司 75% 股权；Julia Collier 重返 Skims 出任首席营销官",
+      "source": "WWD 国际时尚特讯",
+      "publish_date": "2026-12-01",
+      "url": "https://mp.weixin.qq.com/s/G3sJlcRDOck6RDEnWoYckw",
       "summary": "",
       "keywords": [],
       "cover": ""
