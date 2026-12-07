@@ -1,60 +1,60 @@
 {
   "stats": {
-    "total_articles": 3588,
+    "total_articles": 3660,
     "source_count": 18,
     "date_range": {
       "start": "2026-06-15",
-      "end": "2026-12-01"
+      "end": "2026-12-07"
     },
-    "last_update": "2026-12-02T17:38:43.411280"
+    "last_update": "2026-12-07T17:11:52.728270"
   },
   "latest": [
     {
-      "id": 4186,
-      "title": "美团谈本地生活竞争逻辑，同步披露与微信合作进展",
-      "source": "亿邦动力",
-      "publish_date": "2026-12-01",
-      "url": "https://mp.weixin.qq.com/s/GXVRhsbO3IeiDtdFm-DgPQ",
+      "id": 4272,
+      "title": "让小鼠“断供”NAD半年,身体发生了什么?",
+      "source": "肤见未来实验室",
+      "publish_date": "2026-12-07",
+      "url": "https://mp.weixin.qq.com/s/IoJX-6nXcOxCxIcnLGGz2w",
       "summary": "",
       "keywords": [],
       "cover": ""
     },
     {
-      "id": 4187,
-      "title": "TikTok墨西哥试水先买后付，分期支付渐成拉美电商标配",
-      "source": "亿邦动力",
-      "publish_date": "2026-12-01",
-      "url": "https://mp.weixin.qq.com/s/pXYtB-1Cg0vJXqW9e_sb1g",
+      "id": 4271,
+      "title": "2026上海日化协会年会回顾｜从看趋势到找方法，这场年会带来了什么？",
+      "source": "上海日化协会",
+      "publish_date": "2026-12-07",
+      "url": "https://mp.weixin.qq.com/s/DGekIMKl1MYBd1oNKx-epw",
       "summary": "",
       "keywords": [],
       "cover": ""
     },
     {
-      "id": 4188,
-      "title": "AI时代，宁德时代会被平替吗?",
-      "source": "亿邦动力",
-      "publish_date": "2026-12-01",
-      "url": "https://mp.weixin.qq.com/s/JAInaR9e7PRoJ2aG3_dAeg",
+      "id": 4266,
+      "title": "DeepSeek联手华为昇腾，黄仁勋最害怕的事发生了",
+      "source": "财经早餐",
+      "publish_date": "2026-12-04",
+      "url": "https://mp.weixin.qq.com/s/obFN2jrHKMFdI2JxZcIU1w",
       "summary": "",
       "keywords": [],
       "cover": ""
     },
     {
-      "id": 4189,
-      "title": "微信小店双12大促来了：好店享全补，直播最高奖200万点成长卡",
-      "source": "亿邦动力",
-      "publish_date": "2026-12-01",
-      "url": "https://mp.weixin.qq.com/s/kcrCymqUrATqjbP4fyK9-g",
+      "id": 4267,
+      "title": "道明光学：基本盘未失，第二曲线未立",
+      "source": "财经早餐",
+      "publish_date": "2026-12-04",
+      "url": "https://mp.weixin.qq.com/s/-fMWDdjHch3RjQ8oD1axsg",
       "summary": "",
       "keywords": [],
       "cover": ""
     },
     {
-      "id": 4174,
-      "title": "全球动态｜Blumarine 创意总监离任；Puig 收购 Parfums de Marly 和 Initio 母公司 75% 股权；Julia Collier 重返 Skims 出任首席营销官",
-      "source": "WWD 国际时尚特讯",
-      "publish_date": "2026-12-01",
-      "url": "https://mp.weixin.qq.com/s/G3sJlcRDOck6RDEnWoYckw",
+      "id": 4268,
+      "title": "【财经早餐】2026.12.04星期五",
+      "source": "财经早餐",
+      "publish_date": "2026-12-04",
+      "url": "https://mp.weixin.qq.com/s/KsRnl_NCYeKj4UFP9NxstQ",
       "summary": "",
       "keywords": [],
       "cover": ""
