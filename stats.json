@@ -1,60 +1,60 @@
 {
   "stats": {
-    "total_articles": 3661,
+    "total_articles": 3722,
     "source_count": 18,
     "date_range": {
       "start": "2026-06-15",
-      "end": "2026-12-07"
+      "end": "2026-12-08"
     },
-    "last_update": "2026-12-08T15:58:44.358642"
+    "last_update": "2026-12-08T18:02:39.411888"
   },
   "latest": [
     {
-      "id": 4272,
-      "title": "让小鼠“断供”NAD半年,身体发生了什么?",
-      "source": "肤见未来实验室",
-      "publish_date": "2026-12-07",
-      "url": "https://mp.weixin.qq.com/s/IoJX-6nXcOxCxIcnLGGz2w",
+      "id": 4280,
+      "title": "商业洞察｜从业绩赢家挖角高管：时尚行业的新一轮能力采购时代",
+      "source": "WWD 国际时尚特讯",
+      "publish_date": "2026-12-08",
+      "url": "https://mp.weixin.qq.com/s/dpQQEnFxYMlIsDg6L2LkbQ",
       "summary": "",
       "keywords": [],
       "cover": ""
     },
     {
-      "id": 4271,
-      "title": "2026上海日化协会年会回顾｜从看趋势到找方法，这场年会带来了什么？",
-      "source": "上海日化协会",
-      "publish_date": "2026-12-07",
-      "url": "https://mp.weixin.qq.com/s/DGekIMKl1MYBd1oNKx-epw",
+      "id": 4281,
+      "title": "全球动态｜港交所拟推人民币黄金期货；ABG 据悉拟以最高 10 亿美元收购 True Religion",
+      "source": "WWD 国际时尚特讯",
+      "publish_date": "2026-12-08",
+      "url": "https://mp.weixin.qq.com/s/7La1MveH3jNaQ_Ld4LsDSw",
       "summary": "",
       "keywords": [],
       "cover": ""
     },
     {
-      "id": 4266,
-      "title": "DeepSeek联手华为昇腾，黄仁勋最害怕的事发生了",
+      "id": 4282,
+      "title": "零售前瞻｜假日季的消费增量，开始跟着 AI 走？",
+      "source": "WWD 国际时尚特讯",
+      "publish_date": "2026-12-08",
+      "url": "https://mp.weixin.qq.com/s/I5cgfkD-RlyClmD9mAiCOw",
+      "summary": "",
+      "keywords": [],
+      "cover": ""
+    },
+    {
+      "id": 4283,
+      "title": "SJ 全球供应链｜AI 岁末三重奏：销售新引擎、增长分水岭与欧盟合规落槌",
+      "source": "WWD 国际时尚特讯",
+      "publish_date": "2026-12-08",
+      "url": "https://mp.weixin.qq.com/s/B1MojX-8o_UdpioMYzZRQg",
+      "summary": "",
+      "keywords": [],
+      "cover": ""
+    },
+    {
+      "id": 4322,
+      "title": "【财经早餐】2026.12.08星期二",
       "source": "财经早餐",
-      "publish_date": "2026-12-04",
-      "url": "https://mp.weixin.qq.com/s/obFN2jrHKMFdI2JxZcIU1w",
-      "summary": "",
-      "keywords": [],
-      "cover": ""
-    },
-    {
-      "id": 4267,
-      "title": "道明光学：基本盘未失，第二曲线未立",
-      "source": "财经早餐",
-      "publish_date": "2026-12-04",
-      "url": "https://mp.weixin.qq.com/s/-fMWDdjHch3RjQ8oD1axsg",
-      "summary": "",
-      "keywords": [],
-      "cover": ""
-    },
-    {
-      "id": 4268,
-      "title": "【财经早餐】2026.12.04星期五",
-      "source": "财经早餐",
-      "publish_date": "2026-12-04",
-      "url": "https://mp.weixin.qq.com/s/KsRnl_NCYeKj4UFP9NxstQ",
+      "publish_date": "2026-12-08",
+      "url": "https://mp.weixin.qq.com/s/Zyzy_BmHJVKIjUWQ9H-8yA",
       "summary": "",
       "keywords": [],
       "cover": ""
