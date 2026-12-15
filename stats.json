@@ -1,60 +1,60 @@
 {
   "stats": {
-    "total_articles": 3722,
+    "total_articles": 3793,
     "source_count": 18,
     "date_range": {
       "start": "2026-06-15",
-      "end": "2026-12-08"
+      "end": "2026-12-15"
     },
-    "last_update": "2026-12-08T18:02:39.411888"
+    "last_update": "2026-12-15T10:07:14.691433"
   },
   "latest": [
     {
-      "id": 4280,
-      "title": "商业洞察｜从业绩赢家挖角高管：时尚行业的新一轮能力采购时代",
+      "id": 4344,
+      "title": "零售前瞻｜6500 万消费者离场，但九成愿意回来：奢侈品牌拿什么留住？",
       "source": "WWD 国际时尚特讯",
-      "publish_date": "2026-12-08",
-      "url": "https://mp.weixin.qq.com/s/dpQQEnFxYMlIsDg6L2LkbQ",
+      "publish_date": "2026-12-15",
+      "url": "https://mp.weixin.qq.com/s/rjIhWCf4qi4Rsi14Cn8HWA",
       "summary": "",
       "keywords": [],
       "cover": ""
     },
     {
-      "id": 4281,
-      "title": "全球动态｜港交所拟推人民币黄金期货；ABG 据悉拟以最高 10 亿美元收购 True Religion",
+      "id": 4345,
+      "title": "全球动态｜Louis Vuitton 任命女装及鞋履高级副总裁；开云集团公布第二届 Kering Generation Award X MENA 获奖名单；万豪国际集团迎百年",
       "source": "WWD 国际时尚特讯",
-      "publish_date": "2026-12-08",
-      "url": "https://mp.weixin.qq.com/s/7La1MveH3jNaQ_Ld4LsDSw",
+      "publish_date": "2026-12-15",
+      "url": "https://mp.weixin.qq.com/s/FWGjBf7PIK_u33XW0cnneA",
       "summary": "",
       "keywords": [],
       "cover": ""
     },
     {
-      "id": 4282,
-      "title": "零售前瞻｜假日季的消费增量，开始跟着 AI 走？",
+      "id": 4346,
+      "title": "商业洞察｜2026 Q3 财报全线复盘：六大盈利赛道，利润流向了谁？（上）",
       "source": "WWD 国际时尚特讯",
-      "publish_date": "2026-12-08",
-      "url": "https://mp.weixin.qq.com/s/I5cgfkD-RlyClmD9mAiCOw",
+      "publish_date": "2026-12-15",
+      "url": "https://mp.weixin.qq.com/s/lS--g8Z_jUaFENKJR-dQEg",
       "summary": "",
       "keywords": [],
       "cover": ""
     },
     {
-      "id": 4283,
-      "title": "SJ 全球供应链｜AI 岁末三重奏：销售新引擎、增长分水岭与欧盟合规落槌",
+      "id": 4347,
+      "title": "SJ 全球供应链｜欧盟不立禁令，皮草养殖 2033 年底前自愿退出",
       "source": "WWD 国际时尚特讯",
-      "publish_date": "2026-12-08",
-      "url": "https://mp.weixin.qq.com/s/B1MojX-8o_UdpioMYzZRQg",
+      "publish_date": "2026-12-15",
+      "url": "https://mp.weixin.qq.com/s/XA7eujaekiANadLQgjSM3Q",
       "summary": "",
       "keywords": [],
       "cover": ""
     },
     {
-      "id": 4322,
-      "title": "【财经早餐】2026.12.08星期二",
+      "id": 4392,
+      "title": "【财经早餐】2026.12.15星期二",
       "source": "财经早餐",
-      "publish_date": "2026-12-08",
-      "url": "https://mp.weixin.qq.com/s/Zyzy_BmHJVKIjUWQ9H-8yA",
+      "publish_date": "2026-12-15",
+      "url": "https://mp.weixin.qq.com/s/XYccmJXucfh2smGmMC0Vag",
       "summary": "",
       "keywords": [],
       "cover": ""
