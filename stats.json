@@ -1,60 +1,60 @@
 {
   "stats": {
-    "total_articles": 3895,
+    "total_articles": 3920,
     "source_count": 18,
     "date_range": {
       "start": "2026-06-15",
-      "end": "2026-12-18"
+      "end": "2026-12-19"
     },
-    "last_update": "2026-12-18T09:02:03.088685"
+    "last_update": "2026-12-19T09:00:48.077204"
   },
   "latest": [
     {
-      "id": 4488,
-      "title": "OpenAI新一轮融资，遇冷迟迟未完成!",
+      "id": 4532,
+      "title": "【财经早餐】2026.12.19星期六",
       "source": "财经早餐",
-      "publish_date": "2026-12-18",
-      "url": "https://mp.weixin.qq.com/s/uCo8r2FYJbgl-MTR5LZ8-Q",
+      "publish_date": "2026-12-19",
+      "url": "https://mp.weixin.qq.com/s/HovIivqSYXtL6MdJqKMvvQ",
       "summary": "",
       "keywords": [],
       "cover": ""
     },
     {
-      "id": 4489,
-      "title": "【财经早餐】2026.12.18星期五",
+      "id": 4533,
+      "title": "HBM卖到2027、长约锁到2030：美光判断存储缺货还要再撑两年",
       "source": "财经早餐",
-      "publish_date": "2026-12-18",
-      "url": "https://mp.weixin.qq.com/s/QtlYCj__90wfLLQ3bYNY5A",
+      "publish_date": "2026-12-19",
+      "url": "https://mp.weixin.qq.com/s/KK3jTjnXttpYnNQVlV0_Ng",
       "summary": "",
       "keywords": [],
       "cover": ""
     },
     {
-      "id": 4490,
-      "title": "巴比食品，小笼包能否接住基本盘",
-      "source": "财经早餐",
-      "publish_date": "2026-12-18",
-      "url": "https://mp.weixin.qq.com/s/VH5Vh-0jJyZ8ZZrL3MIlbA",
-      "summary": "",
-      "keywords": [],
-      "cover": ""
-    },
-    {
-      "id": 4486,
-      "title": "细胞外囊泡的内吞与内体逃逸机制",
-      "source": "肤见未来实验室",
-      "publish_date": "2026-12-18",
-      "url": "https://mp.weixin.qq.com/s/-amNekrAf1849TycvEnf1Q",
-      "summary": "",
-      "keywords": [],
-      "cover": ""
-    },
-    {
-      "id": 4463,
-      "title": "从1.4%视频Token占比到1200万日活，火山引擎正在重写企业AI交付逻辑",
+      "id": 4520,
+      "title": "告别线性拓进，跨境电商进入“开售即全球”时代",
       "source": "亿邦动力",
-      "publish_date": "2026-12-17",
-      "url": "https://mp.weixin.qq.com/s/Hr_0shsYDJ2NNXtCdxNdPQ",
+      "publish_date": "2026-12-18",
+      "url": "https://mp.weixin.qq.com/s/rwDL-r4YzCR1r7wxlmW00A",
+      "summary": "",
+      "keywords": [],
+      "cover": ""
+    },
+    {
+      "id": 4521,
+      "title": "最低10%成功率？工厂转型跨境电商的试错与新生",
+      "source": "亿邦动力",
+      "publish_date": "2026-12-18",
+      "url": "https://mp.weixin.qq.com/s/_rG0VMBHXTxRYYM5GBPMaQ",
+      "summary": "",
+      "keywords": [],
+      "cover": ""
+    },
+    {
+      "id": 4522,
+      "title": "SHEIN旗下中高端女装品牌MOTF扩大招商，开放ODM、OEM、FOB三种合作模式",
+      "source": "亿邦动力",
+      "publish_date": "2026-12-18",
+      "url": "https://mp.weixin.qq.com/s/b5KZ7vIvrkMYlyyC-N4XcA",
       "summary": "",
       "keywords": [],
       "cover": ""
